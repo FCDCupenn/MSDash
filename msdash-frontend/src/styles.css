@@ -1,0 +1,23 @@
+*{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:#0b0f19;color:#e6edf3}
+a{color:#61dafb;text-decoration:none} a:hover{text-decoration:underline}
+.container{max-width:1200px;margin:0 auto;padding:16px}
+.card{background:#111827;border:1px solid #22293b;border-radius:12px;padding:16px;margin-bottom:16px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.col{flex:1 1 260px}
+input,select,button,textarea{background:#0d1320;color:#e6edf3;border:1px solid #2b3551;border-radius:8px;padding:8px 10px}
+label{font-size:12px;color:#93a4bf;display:block;margin-bottom:6px}
+button{cursor:pointer} button.primary{background:#2563eb;border-color:#2563eb}
+button.ghost{background:transparent;border-color:#2b3551}
+table{width:100%;border-collapse:collapse}
+th,td{border-bottom:1px solid #22293b;padding:8px;text-align:left}
+.badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:#1f2937;color:#cbd5e1;border:1px solid #374151}
+hr{border:0;border-top:1px solid #1f2937;margin:16px 0}
+.metrics{display:flex;gap:16px;flex-wrap:wrap}
+.metric{padding:8px 12px;border-radius:8px;background:#0d1320;border:1px solid #2b3551}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tabs button{padding:8px 12px;border-radius:8px;border:1px solid #2b3551;background:#0d1320}
+.tabs button.active{background:#2563eb;border-color:#2563eb}
+small.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;color:#9aa8c7}
+.error{color:#fca5a5}
+.success{color:#86efac}
+.warn{color:#fde68a}

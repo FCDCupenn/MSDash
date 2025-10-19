@@ -1,0 +1,27 @@
+version: "3.9"
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: msdash_mysql
+    command:
+      - "--default-authentication-plugin=mysql_native_password"
+      - "--character-set-server=utf8mb4"
+      - "--collation-server=utf8mb4_0900_ai_ci"
+      - "--log-bin-trust-function-creators=1" 
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: msdash
+      MYSQL_USER: msuser
+      MYSQL_PASSWORD: mspass
+    ports:
+      - "3306:3306"   # if busy, change left side to 3307
+    volumes:
+      - mysqldata:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-umsuser", "-pmspass"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  mysqldata:
