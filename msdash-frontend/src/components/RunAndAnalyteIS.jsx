@@ -32,15 +32,26 @@ export default function RunAndAnalyteIS({runId,setRunId, analyteId,setAnalyteId,
         <div className="col">
           <label>Analyte</label>
           <select value={analyteId||''} onChange={e=>setAnalyteId(parseInt(e.target.value))}>
-            {(opts.analyte_component_ids||[]).map(id=> <option key={id} value={id}>{id}</option>)}
+            {/* Prefer new shape with names; fallback to legacy id list */}
+            {(opts.analytes?.length ? opts.analytes : (opts.analyte_component_ids||[])).map(opt => {
+              const id   = typeof opt === 'object' ? opt.id   : opt
+              const name = typeof opt === 'object' ? opt.name : String(opt)
+              return <option key={id} value={id}>{name}</option>
+            })}
           </select>
         </div>
+
         <div className="col">
           <label>Internal Standard (IS)</label>
           <select value={isId||''} onChange={e=>setIsId(parseInt(e.target.value))}>
-            {(opts.is_component_ids||[]).map(id=> <option key={id} value={id}>{id}</option>)}
+            {(opts.iss?.length ? opts.iss : (opts.is_component_ids||[])).map(opt => {
+              const id   = typeof opt === 'object' ? opt.id   : opt
+              const name = typeof opt === 'object' ? opt.name : String(opt)
+              return <option key={id} value={id}>{name}</option>
+            })}
           </select>
         </div>
+
       </div>
       {err && <small className="error">{err}</small>}
       <div><small className="mono">Tip: options come from /fit/options</small></div>

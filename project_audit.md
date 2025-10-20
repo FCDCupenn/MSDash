@@ -1,0 +1,369 @@
+# Project Audit Summary
+
+## Tech Stack Signals
+
+### Backend
+- FastAPI detected (from dependencies)
+- Python dependency file: msdash-backend/requirements.txt
+- Uvicorn present
+
+### Frontend
+- React/Next.js detected (from package.json)
+- Vite build tool present
+- Vue/Nuxt detected
+- Webpack present
+
+### Database
+- MySQL driver present
+- Raw SQL files present
+- SQLAlchemy detected (from dependencies)
+
+### Infra/DevOps
+- .env file present
+- Docker configuration present
+
+### Tests
+- Tests folder present
+
+## Detected Routes
+- [FastAPI-like] GET /areas  (msdash-backend/app/routers/isigs.py)
+- [FastAPI-like] GET /levels  (msdash-backend/app/routers/fit.py)
+- [FastAPI-like] GET /options  (msdash-backend/app/routers/isigs.py)
+- [FastAPI-like] GET /options  (msdash-backend/app/routers/fit.py)
+- [FastAPI-like] POST /preview  (msdash-backend/app/routers/fit.py)
+- [FastAPI-like] POST /preview  (msdash-backend/app/routers/quant.py)
+- [FastAPI-like] POST /projects  (msdash-backend/app/routers/registry.py)
+- [FastAPI-like] PATCH /projects/{project_id}  (msdash-backend/app/routers/registry.py)
+- [FastAPI-like] GET /projects/{project_id}/studies  (msdash-backend/app/routers/registry.py)
+- [FastAPI-like] POST /studies  (msdash-backend/app/routers/registry.py)
+- [FastAPI-like] PATCH /studies/{study_id}  (msdash-backend/app/routers/registry.py)
+
+## Detected ORM Models
+- (no ORM models auto-detected)
+
+## Key Files
+- msdash-backend/.env
+- msdash-backend/README.md
+- msdash-backend/requirements.txt
+- msdash-frontend/.env
+- msdash-frontend/node_modules/.vite/deps/package.json
+- msdash-frontend/node_modules/@babel/code-frame/README.md
+- msdash-frontend/node_modules/@babel/code-frame/package.json
+- msdash-frontend/node_modules/@babel/compat-data/README.md
+- msdash-frontend/node_modules/@babel/compat-data/package.json
+- msdash-frontend/node_modules/@babel/core/README.md
+- msdash-frontend/node_modules/@babel/core/package.json
+- msdash-frontend/node_modules/@babel/generator/README.md
+- msdash-frontend/node_modules/@babel/generator/package.json
+- msdash-frontend/node_modules/@babel/helper-compilation-targets/README.md
+- msdash-frontend/node_modules/@babel/helper-compilation-targets/package.json
+- msdash-frontend/node_modules/@babel/helper-globals/README.md
+- msdash-frontend/node_modules/@babel/helper-globals/package.json
+- msdash-frontend/node_modules/@babel/helper-module-imports/README.md
+- msdash-frontend/node_modules/@babel/helper-module-imports/package.json
+- msdash-frontend/node_modules/@babel/helper-module-transforms/README.md
+- msdash-frontend/node_modules/@babel/helper-module-transforms/package.json
+- msdash-frontend/node_modules/@babel/helper-plugin-utils/README.md
+- msdash-frontend/node_modules/@babel/helper-plugin-utils/package.json
+- msdash-frontend/node_modules/@babel/helper-string-parser/README.md
+- msdash-frontend/node_modules/@babel/helper-string-parser/package.json
+- msdash-frontend/node_modules/@babel/helper-validator-identifier/README.md
+- msdash-frontend/node_modules/@babel/helper-validator-identifier/package.json
+- msdash-frontend/node_modules/@babel/helper-validator-option/README.md
+- msdash-frontend/node_modules/@babel/helper-validator-option/package.json
+- msdash-frontend/node_modules/@babel/helpers/README.md
+- msdash-frontend/node_modules/@babel/helpers/package.json
+- msdash-frontend/node_modules/@babel/parser/README.md
+- msdash-frontend/node_modules/@babel/parser/package.json
+- msdash-frontend/node_modules/@babel/plugin-transform-react-jsx-self/README.md
+- msdash-frontend/node_modules/@babel/plugin-transform-react-jsx-self/package.json
+- msdash-frontend/node_modules/@babel/plugin-transform-react-jsx-source/README.md
+- msdash-frontend/node_modules/@babel/plugin-transform-react-jsx-source/package.json
+- msdash-frontend/node_modules/@babel/runtime/README.md
+- msdash-frontend/node_modules/@babel/runtime/package.json
+- msdash-frontend/node_modules/@babel/template/README.md
+- msdash-frontend/node_modules/@babel/template/package.json
+- msdash-frontend/node_modules/@babel/traverse/README.md
+- msdash-frontend/node_modules/@babel/traverse/package.json
+- msdash-frontend/node_modules/@babel/types/README.md
+- msdash-frontend/node_modules/@babel/types/package.json
+- msdash-frontend/node_modules/@esbuild/darwin-x64/README.md
+- msdash-frontend/node_modules/@esbuild/darwin-x64/package.json
+- msdash-frontend/node_modules/@jridgewell/gen-mapping/README.md
+- msdash-frontend/node_modules/@jridgewell/gen-mapping/package.json
+- msdash-frontend/node_modules/@jridgewell/remapping/README.md
+- msdash-frontend/node_modules/@jridgewell/remapping/package.json
+- msdash-frontend/node_modules/@jridgewell/resolve-uri/README.md
+- msdash-frontend/node_modules/@jridgewell/resolve-uri/package.json
+- msdash-frontend/node_modules/@jridgewell/sourcemap-codec/README.md
+- msdash-frontend/node_modules/@jridgewell/sourcemap-codec/package.json
+- msdash-frontend/node_modules/@jridgewell/trace-mapping/README.md
+- msdash-frontend/node_modules/@jridgewell/trace-mapping/package.json
+- msdash-frontend/node_modules/@rolldown/pluginutils/package.json
+- msdash-frontend/node_modules/@rollup/rollup-darwin-x64/README.md
+- msdash-frontend/node_modules/@rollup/rollup-darwin-x64/package.json
+- msdash-frontend/node_modules/@types/babel__core/README.md
+- msdash-frontend/node_modules/@types/babel__core/package.json
+- msdash-frontend/node_modules/@types/babel__generator/README.md
+- msdash-frontend/node_modules/@types/babel__generator/package.json
+- msdash-frontend/node_modules/@types/babel__template/README.md
+- msdash-frontend/node_modules/@types/babel__template/package.json
+- msdash-frontend/node_modules/@types/babel__traverse/README.md
+- msdash-frontend/node_modules/@types/babel__traverse/package.json
+- msdash-frontend/node_modules/@types/d3-array/README.md
+- msdash-frontend/node_modules/@types/d3-array/package.json
+- msdash-frontend/node_modules/@types/d3-color/README.md
+- msdash-frontend/node_modules/@types/d3-color/package.json
+- msdash-frontend/node_modules/@types/d3-ease/README.md
+- msdash-frontend/node_modules/@types/d3-ease/package.json
+- msdash-frontend/node_modules/@types/d3-interpolate/README.md
+- msdash-frontend/node_modules/@types/d3-interpolate/package.json
+- msdash-frontend/node_modules/@types/d3-path/README.md
+- msdash-frontend/node_modules/@types/d3-path/package.json
+- msdash-frontend/node_modules/@types/d3-scale/README.md
+- msdash-frontend/node_modules/@types/d3-scale/package.json
+- msdash-frontend/node_modules/@types/d3-shape/README.md
+- msdash-frontend/node_modules/@types/d3-shape/package.json
+- msdash-frontend/node_modules/@types/d3-time/README.md
+- msdash-frontend/node_modules/@types/d3-time/package.json
+- msdash-frontend/node_modules/@types/d3-timer/README.md
+- msdash-frontend/node_modules/@types/d3-timer/package.json
+- msdash-frontend/node_modules/@types/estree/README.md
+- msdash-frontend/node_modules/@types/estree/package.json
+- msdash-frontend/node_modules/@vitejs/plugin-react/README.md
+- msdash-frontend/node_modules/@vitejs/plugin-react/package.json
+- msdash-frontend/node_modules/asynckit/README.md
+- msdash-frontend/node_modules/asynckit/package.json
+- msdash-frontend/node_modules/axios/README.md
+- msdash-frontend/node_modules/axios/lib/adapters/README.md
+- msdash-frontend/node_modules/axios/lib/core/README.md
+- msdash-frontend/node_modules/axios/lib/env/README.md
+- msdash-frontend/node_modules/axios/lib/helpers/README.md
+- msdash-frontend/node_modules/axios/package.json
+- msdash-frontend/node_modules/baseline-browser-mapping/README.md
+- msdash-frontend/node_modules/baseline-browser-mapping/package.json
+- msdash-frontend/node_modules/browserslist/README.md
+- msdash-frontend/node_modules/browserslist/package.json
+- msdash-frontend/node_modules/call-bind-apply-helpers/README.md
+- msdash-frontend/node_modules/call-bind-apply-helpers/package.json
+- msdash-frontend/node_modules/caniuse-lite/README.md
+- msdash-frontend/node_modules/caniuse-lite/package.json
+- msdash-frontend/node_modules/clsx/package.json
+- msdash-frontend/node_modules/clsx/readme.md
+- msdash-frontend/node_modules/combined-stream/package.json
+- msdash-frontend/node_modules/convert-source-map/README.md
+- msdash-frontend/node_modules/convert-source-map/package.json
+- msdash-frontend/node_modules/csstype/README.md
+- msdash-frontend/node_modules/csstype/package.json
+- msdash-frontend/node_modules/d3-array/README.md
+- msdash-frontend/node_modules/d3-array/package.json
+- msdash-frontend/node_modules/d3-color/README.md
+- msdash-frontend/node_modules/d3-color/package.json
+- msdash-frontend/node_modules/d3-ease/README.md
+- msdash-frontend/node_modules/d3-ease/package.json
+- msdash-frontend/node_modules/d3-format/README.md
+- msdash-frontend/node_modules/d3-format/package.json
+- msdash-frontend/node_modules/d3-interpolate/README.md
+- msdash-frontend/node_modules/d3-interpolate/package.json
+- msdash-frontend/node_modules/d3-path/README.md
+- msdash-frontend/node_modules/d3-path/package.json
+- msdash-frontend/node_modules/d3-scale/README.md
+- msdash-frontend/node_modules/d3-scale/package.json
+- msdash-frontend/node_modules/d3-shape/README.md
+- msdash-frontend/node_modules/d3-shape/package.json
+- msdash-frontend/node_modules/d3-time-format/README.md
+- msdash-frontend/node_modules/d3-time-format/package.json
+- msdash-frontend/node_modules/d3-time/README.md
+- msdash-frontend/node_modules/d3-time/package.json
+- msdash-frontend/node_modules/d3-timer/README.md
+- msdash-frontend/node_modules/d3-timer/package.json
+- msdash-frontend/node_modules/debug/README.md
+- msdash-frontend/node_modules/debug/package.json
+- msdash-frontend/node_modules/decimal.js-light/README.md
+- msdash-frontend/node_modules/decimal.js-light/package.json
+- msdash-frontend/node_modules/delayed-stream/package.json
+- msdash-frontend/node_modules/dom-helpers/README.md
+- msdash-frontend/node_modules/dom-helpers/activeElement/package.json
+- msdash-frontend/node_modules/dom-helpers/addClass/package.json
+- msdash-frontend/node_modules/dom-helpers/addEventListener/package.json
+- msdash-frontend/node_modules/dom-helpers/animate/package.json
+- msdash-frontend/node_modules/dom-helpers/animationFrame/package.json
+- msdash-frontend/node_modules/dom-helpers/attribute/package.json
+- msdash-frontend/node_modules/dom-helpers/camelize/package.json
+- msdash-frontend/node_modules/dom-helpers/camelizeStyle/package.json
+- msdash-frontend/node_modules/dom-helpers/canUseDOM/package.json
+- msdash-frontend/node_modules/dom-helpers/childElements/package.json
+- msdash-frontend/node_modules/dom-helpers/childNodes/package.json
+- msdash-frontend/node_modules/dom-helpers/clear/package.json
+- msdash-frontend/node_modules/dom-helpers/closest/package.json
+- msdash-frontend/node_modules/dom-helpers/collectElements/package.json
+- msdash-frontend/node_modules/dom-helpers/collectSiblings/package.json
+- msdash-frontend/node_modules/dom-helpers/contains/package.json
+- msdash-frontend/node_modules/dom-helpers/css/package.json
+- msdash-frontend/node_modules/dom-helpers/filterEventHandler/package.json
+- msdash-frontend/node_modules/dom-helpers/getComputedStyle/package.json
+- msdash-frontend/node_modules/dom-helpers/getScrollAccessor/package.json
+- msdash-frontend/node_modules/dom-helpers/hasClass/package.json
+- msdash-frontend/node_modules/dom-helpers/height/package.json
+- msdash-frontend/node_modules/dom-helpers/hyphenate/package.json
+- msdash-frontend/node_modules/dom-helpers/hyphenateStyle/package.json
+- msdash-frontend/node_modules/dom-helpers/insertAfter/package.json
+- msdash-frontend/node_modules/dom-helpers/isDocument/package.json
+- msdash-frontend/node_modules/dom-helpers/isInput/package.json
+- msdash-frontend/node_modules/dom-helpers/isTransform/package.json
+- msdash-frontend/node_modules/dom-helpers/isVisible/package.json
+- msdash-frontend/node_modules/dom-helpers/isWindow/package.json
+- msdash-frontend/node_modules/dom-helpers/listen/package.json
+- msdash-frontend/node_modules/dom-helpers/matches/package.json
+- msdash-frontend/node_modules/dom-helpers/nextUntil/package.json
+- msdash-frontend/node_modules/dom-helpers/offset/package.json
+- msdash-frontend/node_modules/dom-helpers/offsetParent/package.json
+- msdash-frontend/node_modules/dom-helpers/ownerDocument/package.json
+- msdash-frontend/node_modules/dom-helpers/ownerWindow/package.json
+- msdash-frontend/node_modules/dom-helpers/package.json
+- msdash-frontend/node_modules/dom-helpers/parents/package.json
+- msdash-frontend/node_modules/dom-helpers/position/package.json
+- msdash-frontend/node_modules/dom-helpers/prepend/package.json
+- msdash-frontend/node_modules/dom-helpers/querySelectorAll/package.json
+- msdash-frontend/node_modules/dom-helpers/remove/package.json
+- msdash-frontend/node_modules/dom-helpers/removeClass/package.json
+- msdash-frontend/node_modules/dom-helpers/removeEventListener/package.json
+- msdash-frontend/node_modules/dom-helpers/scrollLeft/package.json
+- msdash-frontend/node_modules/dom-helpers/scrollParent/package.json
+- msdash-frontend/node_modules/dom-helpers/scrollTo/package.json
+- msdash-frontend/node_modules/dom-helpers/scrollTop/package.json
+- msdash-frontend/node_modules/dom-helpers/scrollbarSize/package.json
+- msdash-frontend/node_modules/dom-helpers/siblings/package.json
+- msdash-frontend/node_modules/dom-helpers/text/package.json
+- msdash-frontend/node_modules/dom-helpers/toggleClass/package.json
+- msdash-frontend/node_modules/dom-helpers/transitionEnd/package.json
+- msdash-frontend/node_modules/dom-helpers/triggerEvent/package.json
+- msdash-frontend/node_modules/dom-helpers/width/package.json
+- msdash-frontend/node_modules/dunder-proto/README.md
+- msdash-frontend/node_modules/dunder-proto/package.json
+- msdash-frontend/node_modules/electron-to-chromium/README.md
+- msdash-frontend/node_modules/electron-to-chromium/package.json
+- msdash-frontend/node_modules/es-define-property/README.md
+- msdash-frontend/node_modules/es-define-property/package.json
+- msdash-frontend/node_modules/es-errors/README.md
+- msdash-frontend/node_modules/es-errors/package.json
+- msdash-frontend/node_modules/es-object-atoms/README.md
+- msdash-frontend/node_modules/es-object-atoms/package.json
+- msdash-frontend/node_modules/es-set-tostringtag/README.md
+- msdash-frontend/node_modules/es-set-tostringtag/package.json
+- msdash-frontend/node_modules/esbuild/README.md
+- msdash-frontend/node_modules/esbuild/package.json
+- msdash-frontend/node_modules/escalade/package.json
+- msdash-frontend/node_modules/escalade/readme.md
+- msdash-frontend/node_modules/eventemitter3/README.md
+- msdash-frontend/node_modules/eventemitter3/package.json
+- msdash-frontend/node_modules/fast-equals/README.md
+- msdash-frontend/node_modules/fast-equals/package.json
+- msdash-frontend/node_modules/follow-redirects/README.md
+- msdash-frontend/node_modules/follow-redirects/package.json
+- msdash-frontend/node_modules/form-data/README.md
+- msdash-frontend/node_modules/form-data/package.json
+- msdash-frontend/node_modules/function-bind/README.md
+- msdash-frontend/node_modules/function-bind/package.json
+- msdash-frontend/node_modules/gensync/README.md
+- msdash-frontend/node_modules/gensync/package.json
+- msdash-frontend/node_modules/get-intrinsic/README.md
+- msdash-frontend/node_modules/get-intrinsic/package.json
+- msdash-frontend/node_modules/get-proto/README.md
+- msdash-frontend/node_modules/get-proto/package.json
+- msdash-frontend/node_modules/gopd/README.md
+- msdash-frontend/node_modules/gopd/package.json
+- msdash-frontend/node_modules/has-symbols/README.md
+- msdash-frontend/node_modules/has-symbols/package.json
+- msdash-frontend/node_modules/has-tostringtag/README.md
+- msdash-frontend/node_modules/has-tostringtag/package.json
+- msdash-frontend/node_modules/hasown/README.md
+- msdash-frontend/node_modules/hasown/package.json
+- msdash-frontend/node_modules/internmap/README.md
+- msdash-frontend/node_modules/internmap/package.json
+- msdash-frontend/node_modules/js-tokens/README.md
+- msdash-frontend/node_modules/js-tokens/package.json
+- msdash-frontend/node_modules/jsesc/README.md
+- msdash-frontend/node_modules/jsesc/package.json
+- msdash-frontend/node_modules/json5/README.md
+- msdash-frontend/node_modules/json5/package.json
+- msdash-frontend/node_modules/lodash/README.md
+- msdash-frontend/node_modules/lodash/package.json
+- msdash-frontend/node_modules/loose-envify/README.md
+- msdash-frontend/node_modules/loose-envify/package.json
+- msdash-frontend/node_modules/lru-cache/README.md
+- msdash-frontend/node_modules/lru-cache/package.json
+- msdash-frontend/node_modules/math-intrinsics/README.md
+- msdash-frontend/node_modules/math-intrinsics/package.json
+- msdash-frontend/node_modules/mime-db/README.md
+- msdash-frontend/node_modules/mime-db/package.json
+- msdash-frontend/node_modules/mime-types/README.md
+- msdash-frontend/node_modules/mime-types/package.json
+- msdash-frontend/node_modules/ms/package.json
+- msdash-frontend/node_modules/ms/readme.md
+- msdash-frontend/node_modules/nanoid/README.md
+- msdash-frontend/node_modules/nanoid/async/package.json
+- msdash-frontend/node_modules/nanoid/non-secure/package.json
+- msdash-frontend/node_modules/nanoid/package.json
+- msdash-frontend/node_modules/nanoid/url-alphabet/package.json
+- msdash-frontend/node_modules/node-releases/README.md
+- msdash-frontend/node_modules/node-releases/package.json
+- msdash-frontend/node_modules/object-assign/package.json
+- msdash-frontend/node_modules/object-assign/readme.md
+- msdash-frontend/node_modules/picocolors/README.md
+- msdash-frontend/node_modules/picocolors/package.json
+- msdash-frontend/node_modules/postcss/README.md
+- msdash-frontend/node_modules/postcss/package.json
+- msdash-frontend/node_modules/prop-types/README.md
+- msdash-frontend/node_modules/prop-types/node_modules/react-is/README.md
+- msdash-frontend/node_modules/prop-types/node_modules/react-is/package.json
+- msdash-frontend/node_modules/prop-types/package.json
+- msdash-frontend/node_modules/proxy-from-env/README.md
+- msdash-frontend/node_modules/proxy-from-env/package.json
+- msdash-frontend/node_modules/react-dom/README.md
+- msdash-frontend/node_modules/react-dom/package.json
+- msdash-frontend/node_modules/react-is/README.md
+- msdash-frontend/node_modules/react-is/package.json
+- msdash-frontend/node_modules/react-refresh/README.md
+- msdash-frontend/node_modules/react-refresh/package.json
+- msdash-frontend/node_modules/react-smooth/README.md
+- msdash-frontend/node_modules/react-smooth/package.json
+- msdash-frontend/node_modules/react-transition-group/CSSTransition/package.json
+- msdash-frontend/node_modules/react-transition-group/README.md
+- msdash-frontend/node_modules/react-transition-group/ReplaceTransition/package.json
+- msdash-frontend/node_modules/react-transition-group/SwitchTransition/package.json
+- msdash-frontend/node_modules/react-transition-group/Transition/package.json
+- msdash-frontend/node_modules/react-transition-group/TransitionGroup/package.json
+- msdash-frontend/node_modules/react-transition-group/TransitionGroupContext/package.json
+- msdash-frontend/node_modules/react-transition-group/config/package.json
+- msdash-frontend/node_modules/react-transition-group/package.json
+- msdash-frontend/node_modules/react/README.md
+- msdash-frontend/node_modules/react/package.json
+- msdash-frontend/node_modules/recharts-scale/README.md
+- msdash-frontend/node_modules/recharts-scale/package.json
+- msdash-frontend/node_modules/recharts/README.md
+- msdash-frontend/node_modules/recharts/package.json
+- msdash-frontend/node_modules/rollup/README.md
+- msdash-frontend/node_modules/rollup/dist/es/package.json
+- msdash-frontend/node_modules/rollup/package.json
+- msdash-frontend/node_modules/scheduler/README.md
+- msdash-frontend/node_modules/scheduler/package.json
+- msdash-frontend/node_modules/semver/README.md
+- msdash-frontend/node_modules/semver/package.json
+- msdash-frontend/node_modules/source-map-js/README.md
+- msdash-frontend/node_modules/source-map-js/package.json
+- msdash-frontend/node_modules/tiny-invariant/README.md
+- msdash-frontend/node_modules/tiny-invariant/dist/esm/package.json
+- msdash-frontend/node_modules/tiny-invariant/package.json
+- msdash-frontend/node_modules/update-browserslist-db/README.md
+- msdash-frontend/node_modules/update-browserslist-db/package.json
+- msdash-frontend/node_modules/victory-vendor/README.md
+- msdash-frontend/node_modules/victory-vendor/package.json
+- msdash-frontend/node_modules/vite/README.md
+- msdash-frontend/node_modules/vite/package.json
+- msdash-frontend/node_modules/vite/types/package.json
+- msdash-frontend/node_modules/yallist/README.md
+- msdash-frontend/node_modules/yallist/package.json
+- msdash-frontend/package.json
+- msdash-frontend/vite.config.js
+- msdash/docker-compose.yml

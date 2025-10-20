@@ -72,9 +72,13 @@ class QuantifyPreviewIn(BaseModel):
 class UnknownQuantRow(BaseModel):
     sample_id: int
     source_label: str
+    matrix: Optional[str] = None
+    group_no: Optional[int] = None
+    time_hr: Optional[float] = None
     y_unknown: Optional[float]
     conc_est: Optional[float]
     flag: Optional[str] = None
+    day: Optional[int] = None
 
 class UnknownQuantOut(BaseModel):
     analyte_component_id: int

@@ -10,21 +10,46 @@ router = APIRouter(prefix="/fit", tags=["fit"])
 
 @router.get("/options")
 def fit_options(run_id: int, db: Session = Depends(get_db)):
-    analytes = [r.analyte_component_id for r in db.execute(text(
-        "SELECT DISTINCT analyte_component_id FROM calibration_levels WHERE run_id=:r"
-    ), {"r": run_id}).fetchall()]
+    # analytes used in this run (from calibration_levels) + names
+    anl_rows = db.execute(text("""
+        SELECT DISTINCT
+               cl.analyte_component_id AS id,
+               c.name                   AS name
+          FROM calibration_levels cl
+          JOIN components c
+            ON c.component_id = cl.analyte_component_id
+         WHERE cl.run_id = :r
+         ORDER BY id
+    """), {"r": run_id}).fetchall()
 
-    is_ids = [r.is_component_id for r in db.execute(text("""
-        SELECT DISTINCT im.is_component_id
+    # IS present for this run (seen with those same samples) + names
+    is_rows = db.execute(text("""
+        SELECT DISTINCT
+               im.is_component_id AS id,
+               c.name             AS name
           FROM calibration_levels cl
           JOIN is_measurements im
-            ON im.project_id=cl.project_id
-           AND im.study_id=cl.study_id
-           AND im.sample_id=cl.sample_id
-         WHERE cl.run_id=:r
-    """), {"r": run_id}).fetchall()]
+            ON im.project_id = cl.project_id
+           AND im.study_id   = cl.study_id
+           AND im.sample_id  = cl.sample_id
+          JOIN components c
+            ON c.component_id = im.is_component_id
+         WHERE cl.run_id = :r
+         ORDER BY id
+    """), {"r": run_id}).fetchall()
 
-    return {"analyte_component_ids": analytes, "is_component_ids": is_ids}
+    analytes = [{"id": int(r.id), "name": r.name or f"Component {int(r.id)}"} for r in anl_rows]
+    iss      = [{"id": int(r.id), "name": r.name or f"Component {int(r.id)}"} for r in is_rows]
+
+    # keep legacy arrays so older UI code won’t break
+    return {
+        "analytes": analytes,
+        "iss": iss,
+        "analyte_component_ids": [a["id"] for a in analytes],
+        "is_component_ids": [i["id"] for i in iss],
+    }
+
+
 
 @router.get("/levels", response_model=list[LevelRow])
 def get_levels(run_id: int, analyte_component_id: int, is_component_id: int, db: Session = Depends(get_db)):

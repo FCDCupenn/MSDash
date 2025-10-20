@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from .routers import registry, fit, isigs
+from .routers import registry, fit, isigs, quant
 from .routers.isigs import quant_router
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -24,3 +24,4 @@ app.include_router(registry.router)
 app.include_router(fit.router)
 app.include_router(isigs.router)
 app.include_router(quant_router)
+app.include_router(quant.router)

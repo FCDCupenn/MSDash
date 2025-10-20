@@ -33,5 +33,25 @@ export async function listStudies(project_id, { q = '', limit = 20, offset = 0 }
   return res.data; // { total, limit, offset, items: [...] }
 }
 
+
+// src/api.js (append)
+export async function getUnknownsSummary({ study_id, analyte_id, run_id } = {}) {
+  // primary: ask the backend for a pre-aggregated summary
+  try {
+    const res = await client.get(`/unknowns/summary`, {
+      params: {
+        study_id: study_id ?? undefined,
+        analyte_id: analyte_id ?? undefined,
+        run_id: run_id ?? undefined,
+      },
+    });
+    return res.data;
+  } catch (err) {
+    // If your backend doesn’t have this route yet, you’ll get 404 here.
+    // You can either add the backend route (below), or implement a local fallback.
+    throw err;
+  }
+}
+
 export default client
 
